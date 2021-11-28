@@ -5,6 +5,6 @@ Welcome to the drupal wiki!
 
 للتعامل مع النسخه باستخدام git استخدموا الامر التالي
 
-git clone -b mosquesa-dev --single-branch https://github.com/abufaisal4421/mosque-sa.git
+`git clone -b mosquesa-dev --single-branch https://github.com/abufaisal4421/mosque-sa.git`
 
 ملاحظه اضافة المميزات لنسخة المطورين لا تعني ضرورة اضافتها للنسخة النهائية المستقره من التوزيعه
